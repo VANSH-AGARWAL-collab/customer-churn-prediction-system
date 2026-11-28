@@ -1,0 +1,8 @@
+{
+  "selected_threshold": 0.57,
+  "default_threshold": 0.50,
+  "model_type": "LogisticRegression",
+  "class_weight": "balanced",
+  "random_state": 42,
+  "max_iter": 1000
+}

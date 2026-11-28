@@ -1,0 +1,16 @@
+# Core Data Science & Machine Learning Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.6.0
+
+# Visualization Libraries for EDA & Interactive App
+matplotlib>=3.7.0
+seaborn>=0.12.0
+altair>=5.0.0
+pillow>=10.0.0
+
+# Model Persistence
+joblib>=1.3.0
+
+# Web Application Framework (st.html & width='stretch' support)
+streamlit>=1.50.0
